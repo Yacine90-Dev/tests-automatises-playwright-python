@@ -12,3 +12,13 @@ Suite de tests End-to-End (E2E) structurée avec le **Page Object Model (POM)**,
 1. `pip install -r requirements.txt`
 2. `python -m playwright install`
 3. `python -m pytest --html=rapport.html --self-contained-html --screenshot=only-on-failure`
+ 
+## Badges & Rapport visuel 
+![ISTQB](https://shields.io) ![Python](https://shields.io) ![Playwright](https://shields.io) 
+ 
+![Rapport de tests Pytest](images/rapport_pytest.png) 
+ 
+## Badges & Rapport visuel 
+![ISTQB](https://shields.io) ![Python](https://shields.io) ![Playwright](https://shields.io) 
+ 
+![Rapport de tests Pytest](images/rapport_pytest.png) 
