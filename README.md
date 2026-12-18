@@ -1,12 +1,14 @@
-# 🧪 Portfolio Automatisation des Tests — Python & Playwright
+# 🧪 Portfolio QA — Automatisation Python & Playwright
 
-Ce projet présente mes scripts d'automatisation de tests fonctionnels (End-to-End) réalisés avec **Python**, **Pytest** et **Playwright**, selon les bonnes pratiques **ISTQB**.
+Suite de tests End-to-End (E2E) structurée avec le **Page Object Model (POM)**, **Pytest** et **Playwright**, selon les standards **ISTQB**.
 
-## 🎯 Scénarios couverts
-* **Tests de recherche (`test_wikipedia.py`) :** Vérification du moteur de recherche et affichage des résultats attendus.
-* **Tests d'authentification (`test_connexion.py`) :** Cas passants, cas non passants (gestion des erreurs) et capture d'écran automatique en cas d'anomalie sur SauceDemo.
+## 🏗️ Architecture & Scénarios
+* **`pages/` (Page Object Model) :** Séparation des sélecteurs (`LoginPage`, `BoutiquePage`) et des scénarios pour une maintenance facilitée.
+* **`test_connexion.py` :** Scénarios passants et non passants sur l'authentification SauceDemo.
+* **`test_panier_commande.py` :** Parcours E2E complet (tri par prix, ajout panier, vérification dynamique du badge et calcul du sous-total).
+* **`test_wikipedia.py` :** Vérification fonctionnelle du moteur de recherche.
 
-## 🚀 Lancer les tests localement
-1. Installer les dépendances : `pip install -r requirements.txt`
-2. Installer les navigateurs : `python -m playwright install`
-3. Exécuter les tests avec rapport HTML : `python -m pytest --html=rapport.html --self-contained-html --screenshot=only-on-failure`
+## 🚀 Exécution
+1. `pip install -r requirements.txt`
+2. `python -m playwright install`
+3. `python -m pytest --html=rapport.html --self-contained-html --screenshot=only-on-failure`
